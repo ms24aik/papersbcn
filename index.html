@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papers in Barcelona guide</title>
+<meta name="claude:search" content="An unofficial guide, in English and Spanish, to paperwork for newcomers in Barcelona: padrón, NIE and TIE, Seguridad Social, health card, residence by arraigo, nationality and DNI, passport and social help. Visitors search a topic and open step-by-step cards listing documents, where to go and tips. Clean city-portal style in deep blue, turquoise and coral with an illustrated skyline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1530);--soft:light-dark(#eef3ff,#111f42);--ink:light-dark(#101a33,#e9eefc);--mute:light-dark(#4b5675,#a8b4d6);--blue:#1f3fbf;--deep:#13277a;--tq:#19a7a0;--coral:#ff6b4a;--line:light-dark(#d9e1f5,#26386b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:20px}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,input{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.util{background:var(--deep);color:#d6defa;font-size:14px;padding:6px max(5vw,16px)}
+.util .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand svg{width:48px;height:48px;flex:none}
+.brand b{font:800 21px Archivo,sans-serif}
+.brand small{display:block;font-size:13px;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:2px}
+nav a{text-decoration:none;font:600 15px Archivo,sans-serif;padding:10px 12px;border-radius:8px}
+nav a:hover{background:var(--soft)}
+.lang{background:var(--coral);color:#fff;border:0;border-radius:8px;min-height:44px;min-width:52px;font:800 15px Archivo,sans-serif;cursor:pointer}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;min-width:44px;color:inherit}
+@media(max-width:900px){nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}}
+.hero{background:var(--blue);color:#fff;padding:0 max(5vw,16px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;min-height:min(540px,76vh)}
+.hero h1{font-size:clamp(34px,4.8vw,52px);margin-bottom:16px}
+.hero p{font-size:18px;color:#dfe6ff;max-width:32em;margin:0 0 22px}
+.search{display:flex;background:#fff;border-radius:12px;padding:6px;gap:6px;max-width:560px}
+.search input{flex:1;border:0;padding:10px 12px;color:#101a33;background:transparent;outline:none}
+.search button{background:var(--coral);border:0;border-radius:9px;padding:0 18px;font:700 15px Archivo,sans-serif;color:#fff;cursor:pointer;min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:6px 14px;cursor:pointer;min-height:38px;font-size:14px}
+.hero svg{width:100%;height:auto;display:block;align-self:end}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:36px}}
+.warn{background:light-dark(#fff3ef,#3a1d18);border-left:4px solid var(--coral);padding:14px 18px;border-radius:8px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+.step{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;position:relative}
+.step:after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--tq);font-weight:800;z-index:1}
+.step:last-child:after{content:none}
+.step b{display:block;font:800 18px Archivo,sans-serif;color:var(--tq)}
+.step span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.step:after{content:"↓";right:auto;left:50%;top:auto;bottom:-16px;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+details.g{border:1px solid var(--line);border-radius:16px;background:var(--bg);overflow:hidden}
+details.g summary{list-style:none;cursor:pointer;padding:20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center}
+details.g summary::-webkit-details-marker{display:none}
+.ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.ico svg{width:28px;height:28px}
+summary h3{font-size:20px}
+summary p{margin:3px 0 0;font-size:14px;color:var(--mute)}
+.body{padding:0 20px 20px;border-top:1px solid var(--line)}
+.body h4{font:700 15px Archivo,sans-serif;margin:16px 0 6px;color:var(--blue)}
+:root[data-theme=dark] .body h4{color:#8ea6ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .body h4{color:#8ea6ff}}
+.body ul{margin:0;padding-left:20px}
+.body li{margin:3px 0}
+.body .off{display:inline-block;margin-top:14px;font-weight:600;color:var(--tq)}
+#none{display:none;color:var(--mute)}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.ph{background:var(--deep);color:#fff;border-radius:14px;padding:18px}
+.ph b{display:block;font:800 36px Archivo,sans-serif;color:#7fe3dc}
+.ph span{font-size:14px;color:#d6defa}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tip{border-top:4px solid var(--tq);background:var(--soft);padding:16px;border-radius:0 0 12px 12px}
+.tip b{font-family:Archivo,sans-serif}
+.tip p{margin:6px 0 0;font-size:15px;color:var(--mute)}
+footer{background:#0a1747;color:#c3cdf0;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+footer a{display:block;padding:3px 0;text-decoration:none}
+footer a:hover{color:#fff}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="util"><div class="wrap"><span>Independent guide · not an official government website</span><span>Emergencies: 112</span></div></div>
+<header><div class="wrap">
+<a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1f3fbf"/><path d="M8 34h32" stroke="#7fe3dc" stroke-width="3" stroke-linecap="round"/><path d="M12 33V22l3-6 3 6v11M21 33V14l3-7 3 7v19M30 33V20l3-5 3 5v13" fill="#fff"/><circle cx="37" cy="11" r="4" fill="#ff6b4a"/></svg><span><b>Papers BCN</b><small>Your paperwork in Barcelona, made simple</small></span></a>
+<button class="lang" id="lang" aria-label="Cambiar a español">ES</button>
+<button class="menu" id="menu" aria-label="Open menu">☰</button>
+<nav id="nav"><a href="#start">Where to start</a><a href="#guides">Guides</a><a href="#phones">Phones</a><a href="#tips">Tips</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<div style="padding-block:40px">
+<h1>Your papers in Barcelona, step by step</h1>
+<p>Padrón, NIE, TIE, Seguridad Social, health card, help and nationality explained in plain words, with what to bring and where to go.</p>
+<form class="search" id="sform" role="search"><input id="q" type="search" placeholder="What paper do you need?" aria-label="Search guides"><button>Search</button></form>
+<div class="chips"><button data-q="padrón">Padrón</button><button data-q="NIE">NIE / TIE</button><button data-q="seguridad">Seguridad Social</button><button data-q="ayuda">Ayudas</button><button data-q="DNI">Nationality & DNI</button></div>
+</div>
+<svg viewBox="0 0 600 460" role="img" aria-label="Illustration of a document folder with passport and NIE card in front of the Barcelona skyline and sea">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3355d6"/><stop offset="1" stop-color="#8fb0ff"/></linearGradient><linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19a7a0"/><stop offset="1" stop-color="#0d6b6a"/></linearGradient></defs>
+<rect x="20" y="20" width="560" height="440" rx="28" fill="url(#sk)"/>
+<circle cx="470" cy="110" r="44" fill="#ff8a6e"/>
+<path d="M20 300 Q160 230 300 280 T580 250 V460 H20Z" fill="#5f7fe6" opacity=".6"/>
+<g fill="#1a2f8f"><rect x="50" y="250" width="40" height="90"/><path d="M110 340V210l9-50 9 50v130Z"/><path d="M132 340V190l11-70 11 70v150Z"/><path d="M158 340V205l10-55 10 55v135Z"/><rect x="106" y="270" width="76" height="70"/><rect x="420" y="200" width="20" height="140" rx="10"/><path d="M430 150q16 26 10 50h-20q-6-24 10-50Z"/><rect x="456" y="258" width="48" height="82"/><rect x="510" y="236" width="40" height="104"/></g>
+<rect x="20" y="340" width="560" height="120" fill="url(#se)"/>
+<g stroke="#b9f1ec" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M60 372h60M460 380h70M500 420h40M60 430h50"/></g>
+<g transform="translate(200 170) rotate(-4)"><rect width="230" height="250" rx="12" fill="#e9eefc"/><rect x="0" y="-18" width="90" height="30" rx="8" fill="#e9eefc"/><rect x="18" y="26" width="160" height="12" rx="6" fill="#b8c4ee"/><rect x="18" y="50" width="190" height="10" rx="5" fill="#cfd8f5"/><rect x="18" y="70" width="170" height="10" rx="5" fill="#cfd8f5"/><text x="18" y="118" font-family="Archivo,sans-serif" font-weight="800" font-size="26" fill="#1f3fbf">PADRÓN</text><path d="M160 150l14 14 28-30" stroke="#19a7a0" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(150 300) rotate(-12)"><rect width="110" height="150" rx="10" fill="#7a1f2e"/><circle cx="55" cy="62" r="24" fill="none" stroke="#e8c27a" stroke-width="4"/><text x="55" y="122" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="700" font-size="14" fill="#e8c27a">PASSPORT</text></g>
+<g transform="translate(350 330) rotate(6)"><rect width="170" height="104" rx="10" fill="#fff"/><rect x="12" y="14" width="48" height="60" rx="6" fill="#b8c4ee"/><circle cx="36" cy="36" r="11" fill="#1f3fbf"/><rect x="70" y="18" width="86" height="12" rx="6" fill="#1f3fbf"/><rect x="70" y="40" width="70" height="9" rx="4" fill="#cfd8f5"/><rect x="70" y="58" width="80" height="9" rx="4" fill="#cfd8f5"/><text x="12" y="94" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#ff6b4a">NIE · TIE</text></g>
+</svg>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="warn"><b>Please note:</b> this is a free, independent guide, not an official website. Rules, forms and fees change. Always check the official link on each card before you go, and book appointments only on official websites, where they are free.</p>
+</div></section>
+
+<section class="band" id="start" style="background:var(--soft);padding-top:clamp(28px,4vw,48px)"><div class="wrap">
+<h2>Where to start when you arrive</h2>
+<div class="steps">
+<a class="step" href="#g-padron"><b>Padrón</b><span>Register your address with the city</span></a>
+<a class="step" href="#g-nie"><b>NIE / TIE</b><span>Your foreigner number and card</span></a>
+<a class="step" href="#g-ss"><b>Seguridad Social</b><span>Number to work legally</span></a>
+<a class="step" href="#g-salud"><b>Health card</b><span>Your doctor at the local CAP</span></a>
+<a class="step" href="#g-ayuda"><b>Ayudas</b><span>Social services and support</span></a>
+</div>
+<p style="color:var(--mute);font-size:14px;margin-top:14px">The usual order for most people. Your own case can be different.</p>
+</div></section>
+
+<section class="band" id="guides"><div class="wrap">
+<h2>Guides</h2>
+<div class="grid" id="list"></div>
+<p id="none">No guide matches that search. Try “padrón”, “NIE” or “ayuda”.</p>
+</div></section>
+
+<section class="band" id="phones" style="background:var(--soft)"><div class="wrap">
+<h2>Useful phone numbers</h2>
+<div class="phones">
+<div class="ph"><b>010</b><span>Barcelona city information and padrón appointments</span></div>
+<div class="ph"><b>012</b><span>Catalan government information line</span></div>
+<div class="ph"><b>060</b><span>Spanish central government information</span></div>
+<div class="ph"><b>112</b><span>Emergencies: police, ambulance, fire</span></div>
+</div>
+</div></section>
+
+<section class="band" id="tips"><div class="wrap">
+<h2>Tips that save time</h2>
+<div class="tips">
+<div class="tip"><b>Keep copies</b><p>Bring the original and a photocopy of every document. Keep photos of them on your phone too.</p></div>
+<div class="tip"><b>Appointments are free</b><p>Never pay anyone for a “cita previa”. Book only on the official websites or phone lines.</p></div>
+<div class="tip"><b>Padrón history matters</b><p>Many procedures, like arraigo, ask how long you have been registered. Register early and don't let it expire.</p></div>
+<div class="tip"><b>Translate and legalise</b><p>Papers from your country usually need an apostille or legalisation and a sworn translation into Spanish.</p></div>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<div><h3>Papers BCN</h3><p>A free, independent guide for newcomers in Barcelona. Not linked to any government office. Information is general and may change.</p></div>
+<div><h3>Guides</h3><a href="#g-padron">Padrón</a><a href="#g-nie">NIE and TIE</a><a href="#g-ss">Seguridad Social</a><a href="#g-ayuda">Ayudas</a><a href="#g-dni">Nationality and DNI</a></div>
+<div><h3>Official websites</h3><a href="https://ajuntament.barcelona.cat/">Barcelona City Council</a><a href="https://sede.administracionespublicas.gob.es/">Cita previa extranjería</a><a href="https://www.seg-social.es/">Seguridad Social</a><a href="https://catsalut.gencat.cat/">CatSalut</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const I={
+home:'<path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z" fill="none" stroke="currentColor" stroke-width="2"/>',
+card:'<rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 10h4M14 14h4" stroke="currentColor" stroke-width="2"/>',
+work:'<rect x="3" y="7" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7V4h6v3" fill="none" stroke="currentColor" stroke-width="2"/>',
+heart:'<path d="M12 20s-8-5-8-11a4 4 0 018-1 4 4 0 018 1c0 6-8 11-8 11z" fill="none" stroke="currentColor" stroke-width="2"/>',
+hand:'<path d="M4 14l4-4h5l3 3-3 1H9m-5 0v5h9l7-5" fill="none" stroke="currentColor" stroke-width="2"/>',
+key:'<circle cx="8" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12h9M18 12v3" stroke="currentColor" stroke-width="2"/>',
+flag:'<path d="M5 21V4h12l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="2"/>',
+book:'<rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/>'};
+const GEN=[
+{id:'g-padron',ic:'home',c:'#1f3fbf',t:'Padrón (empadronamiento)',s:'Register your address with the city',
+what:['The city’s record of who lives at each address. It is the first paper almost everyone needs.','Needed for the health card, social services, school places and residence procedures like arraigo.','You can and should register even if you don’t have residence papers yet.'],
+docs:['Valid ID: passport, NIE/TIE card or DNI','Proof of address: rental contract or property deed','If you live in someone else’s home: their signed authorisation and a copy of their ID','For children: birth certificate or family book','The registration form, given at the office'],
+where:['Citizen offices (OAC) of Barcelona City Council','Book a free appointment online or by calling 010'],
+tips:['Ask for a “volante” or “certificado de empadronamiento” as proof','Non-EU citizens without permanent residence must renew it every 2 years, or it expires'],
+link:['Barcelona City Council','https://ajuntament.barcelona.cat/']},
+{id:'g-nie',ic:'card',c:'#19a7a0',t:'NIE and TIE',s:'Your foreigner number and residence card',
+what:['NIE: your identification number as a foreigner. You need it to work, open a bank account, pay taxes or sign contracts.','TIE: the plastic card with your NIE and photo, for people with a residence or work authorisation.','EU citizens get a green “certificado de registro” with their NIE instead of a TIE.'],
+docs:['Form EX-15 (NIE) or EX-17 (TIE)','Passport, original and copy','Fee form “modelo 790, código 012”, paid at a bank','For TIE: a recent passport-size photo, your resolution letter and usually your padrón','A reason for the NIE, such as a job offer or contract'],
+where:['National Police foreigners’ offices (Extranjería) in Barcelona province','Book a free appointment at “Cita previa extranjería”'],
+tips:['For the TIE, book your fingerprint appointment (“toma de huellas”) soon after your permit is approved','Appointments go fast: check the website at different times of day'],
+link:['Cita previa extranjería','https://sede.administracionespublicas.gob.es/']},
+{id:'g-arraigo',ic:'key',c:'#3e5fe0',t:'Residence by arraigo',s:'Papers for people already living in Spain',
+what:['“Arraigo” is a way to get residence for people already living in Spain without a permit.','Since the 2025 rules there are several kinds: social, socio-laboral, socio-formativo, familiar and “segunda oportunidad”.','Most kinds ask for about 2 years living in Spain, shown mainly through your padrón history.'],
+docs:['Passport valid for the whole process','Padrón history (certificado histórico de empadronamiento)','Criminal record certificate from your country, legalised or apostilled and translated','Other papers depending on the kind: job contract, course enrolment, family documents'],
+where:['Applications go online or to the Oficina de Extranjería','Many people use a lawyer or an NGO for help'],
+tips:['This is the most complex procedure here. Check the current rules before you apply','Free legal advice exists at city services and NGOs: ask at social services'],
+link:['Spanish government: foreigners','https://www.inclusion.gob.es/']},
+{id:'g-ss',ic:'work',c:'#ff6b4a',t:'Seguridad Social',s:'Your number to work and pay contributions',
+what:['Your Social Security number (NUSS) links you to the public system for work, pensions and benefits.','Your employer registers you with it when you start a job.'],
+docs:['Form TA.1','NIE/TIE card or passport'],
+where:['Social Security (TGSS) offices, with appointment','Or online through the “Import@ss” portal'],
+tips:['Ask for your “informe de vida laboral” online: it shows all the days you have worked, and many procedures ask for it'],
+link:['Seguridad Social','https://www.seg-social.es/']},
+{id:'g-salud',ic:'heart',c:'#d84a8f',t:'Health card (TSI)',s:'Public doctor in Catalonia',
+what:['The “Tarjeta Sanitaria Individual” gives access to the public health system in Catalonia (CatSalut).','You get a family doctor at the health centre (CAP) nearest your home.'],
+docs:['Your ID: NIE/TIE or passport','Padrón certificate','Social Security number, if you work'],
+where:['Your local CAP (Centre d’Atenció Primària)'],
+tips:['Emergencies are always attended at hospitals, card or no card','Bring your padrón: it decides which CAP is yours'],
+link:['CatSalut','https://catsalut.gencat.cat/']},
+{id:'g-ayuda',ic:'hand',c:'#e08a00',t:'Ayudas (social help)',s:'Support with money, housing and food',
+what:['Social services (“Serveis Socials”) of the city are the first door for any need.','Ingreso Mínimo Vital: national minimum income, paid by Seguridad Social.','Renda Garantida de Ciutadania: income support from the Catalan government.','There is also help for rent, families and energy bills.'],
+docs:['Padrón certificate','ID: NIE/TIE or passport','Proof of income and of the people living with you'],
+where:['Social services centre of your neighbourhood: ask by calling 010','Ingreso Mínimo Vital: online at Seguridad Social','Renda Garantida: Catalan government, information on 012'],
+tips:['Each help has its own rules on residence time and income. Ask social services which you can get','Applying is free: don’t pay anyone just to fill in public forms'],
+link:['Seguridad Social: Ingreso Mínimo Vital','https://www.seg-social.es/']},
+{id:'g-dni',ic:'flag',c:'#7a1f2e',t:'Spanish nationality and DNI',s:'Becoming Spanish and getting your DNI',
+what:['The DNI is the ID card for Spanish citizens only. Foreigners get it after getting nationality.','Nationality by residence usually needs 10 years of legal residence. Some cases need less: for example 2 years for Latin American countries, or 1 year if married to a Spaniard.','Most people must pass two exams from Instituto Cervantes: DELE A2 (Spanish) and CCSE (culture and constitution).'],
+docs:['Passport and TIE','Birth certificate, legalised and translated','Criminal record certificates','DELE A2 and CCSE certificates'],
+where:['Apply online at the Ministry of Justice','After approval: oath (“jura”), then DNI at the National Police with appointment'],
+tips:['Keep your residence without gaps: a break can restart the years','Start preparing DELE A2 and CCSE early'],
+link:['Ministry of Justice','https://sede.mjusticia.gob.es/']},
+{id:'g-pas',ic:'book',c:'#2b8a3e',t:'Passport',s:'Renewing your passport in Spain',
+what:['Foreigners renew their passport at their own country’s consulate or embassy, not at Spanish offices.','Spanish citizens get a Spanish passport at the National Police with their DNI.'],
+docs:['Old passport','Photos in your country’s format','Your NIE/TIE and padrón, if the consulate asks','The consulate’s own form and fee'],
+where:['Your country’s consulate in Barcelona, or the embassy in Madrid','Check its website for appointments'],
+tips:['Start early: some consulates take weeks or months','Keep your old passport. Some procedures ask to see it'],
+link:['Spanish passport and DNI appointments','https://www.citapreviadnie.es/']}];
+const GES=[
+{what:['El registro del Ayuntamiento de quién vive en cada domicilio. Es el primer papel que necesita casi todo el mundo.','Se pide para la tarjeta sanitaria, los servicios sociales, la escuela y trámites de residencia como el arraigo.','Puedes y debes empadronarte aunque todavía no tengas papeles de residencia.'],
+docs:['Documento de identidad válido: pasaporte, NIE/TIE o DNI','Prueba del domicilio: contrato de alquiler o escritura','Si vives en casa de otra persona: su autorización firmada y copia de su documento','Para menores: certificado de nacimiento o libro de familia','La hoja de inscripción, que te dan en la oficina'],
+where:['Oficinas de Atención Ciudadana (OAC) del Ayuntamiento de Barcelona','Pide cita gratis por internet o llamando al 010'],
+tips:['Pide un “volante” o “certificado de empadronamiento” como prueba','Los extranjeros no comunitarios sin residencia permanente deben renovarlo cada 2 años o caduca'],
+t:'Padrón (empadronamiento)',s:'Registra tu domicilio en el Ayuntamiento',ln:'Ayuntamiento de Barcelona'},
+{t:'NIE y TIE',s:'Tu número y tarjeta de extranjero',
+what:['NIE: tu número de identificación como extranjero. Lo necesitas para trabajar, abrir una cuenta, pagar impuestos o firmar contratos.','TIE: la tarjeta de plástico con tu NIE y tu foto, para quien tiene autorización de residencia o trabajo.','Los ciudadanos de la UE reciben un “certificado de registro” verde con su NIE en lugar de la TIE.'],
+docs:['Formulario EX-15 (NIE) o EX-17 (TIE)','Pasaporte, original y copia','Tasa “modelo 790, código 012”, pagada en el banco','Para la TIE: foto tamaño carné reciente, la resolución y normalmente el padrón','El motivo del NIE, por ejemplo una oferta o contrato de trabajo'],
+where:['Oficinas de extranjería de la Policía Nacional en la provincia de Barcelona','Pide cita gratis en “Cita previa extranjería”'],
+tips:['Para la TIE, pide la cita de “toma de huellas” poco después de que aprueben tu permiso','Las citas vuelan: mira la web a distintas horas del día'],ln:'Cita previa extranjería'},
+{t:'Residencia por arraigo',s:'Papeles para quien ya vive en España',
+what:['El “arraigo” es una vía para obtener residencia si ya vives en España sin permiso.','Desde el reglamento de 2025 hay varios tipos: social, sociolaboral, socioformativo, familiar y de segunda oportunidad.','La mayoría piden unos 2 años viviendo en España, que se demuestran sobre todo con el historial del padrón.'],
+docs:['Pasaporte válido durante todo el trámite','Historial del padrón (certificado histórico de empadronamiento)','Certificado de antecedentes penales de tu país, legalizado o apostillado y traducido','Otros papeles según el tipo: contrato de trabajo, matrícula de un curso, documentos familiares'],
+where:['La solicitud se presenta por internet o en la Oficina de Extranjería','Mucha gente pide ayuda a un abogado o a una ONG'],
+tips:['Es el trámite más complejo de esta guía. Revisa las normas vigentes antes de presentarlo','Hay asesoría jurídica gratuita en servicios municipales y ONG: pregunta en servicios sociales'],ln:'Gobierno de España: extranjería'},
+{t:'Seguridad Social',s:'Tu número para trabajar y cotizar',
+what:['Tu número de la Seguridad Social (NUSS) te une al sistema público de trabajo, pensiones y prestaciones.','Tu empresa te da de alta con él cuando empiezas a trabajar.'],
+docs:['Formulario TA.1','NIE/TIE o pasaporte'],
+where:['Oficinas de la Tesorería General (TGSS), con cita','O por internet en el portal “Import@ss”'],
+tips:['Pide por internet tu “informe de vida laboral”: muestra todos los días que has trabajado y muchos trámites lo piden'],ln:'Seguridad Social'},
+{t:'Tarjeta sanitaria (TSI)',s:'Médico público en Cataluña',
+what:['La “Tarjeta Sanitaria Individual” da acceso a la sanidad pública de Cataluña (CatSalut).','Te asignan médico de cabecera en el centro de salud (CAP) más cercano a tu casa.'],
+docs:['Tu documento: NIE/TIE o pasaporte','Certificado de empadronamiento','Número de la Seguridad Social, si trabajas'],
+where:['Tu CAP (Centre d’Atenció Primària)'],
+tips:['Las urgencias se atienden siempre en el hospital, con o sin tarjeta','Lleva el padrón: decide cuál es tu CAP'],ln:'CatSalut'},
+{t:'Ayudas',s:'Apoyo con dinero, vivienda y comida',
+what:['Los servicios sociales del Ayuntamiento son la primera puerta para cualquier necesidad.','Ingreso Mínimo Vital: renta mínima estatal que paga la Seguridad Social.','Renta Garantizada de Ciudadanía: apoyo económico de la Generalitat de Catalunya.','También hay ayudas para el alquiler, las familias y las facturas de energía.'],
+docs:['Certificado de empadronamiento','Documento: NIE/TIE o pasaporte','Justificantes de ingresos y de las personas que viven contigo'],
+where:['Centro de servicios sociales de tu barrio: pregunta llamando al 010','Ingreso Mínimo Vital: por internet en la Seguridad Social','Renta Garantizada: Generalitat, información en el 012'],
+tips:['Cada ayuda tiene sus propias condiciones de residencia e ingresos. Pregunta en servicios sociales cuál te corresponde','Solicitar es gratis: no pagues a nadie solo por rellenar formularios públicos'],ln:'Seguridad Social: Ingreso Mínimo Vital'},
+{t:'Nacionalidad española y DNI',s:'Hacerte español y conseguir tu DNI',
+what:['El DNI es el documento de identidad solo para ciudadanos españoles. Los extranjeros lo obtienen después de la nacionalidad.','La nacionalidad por residencia suele pedir 10 años de residencia legal. Algunos casos piden menos: por ejemplo 2 años para países latinoamericanos, o 1 año si estás casado con una persona española.','La mayoría debe aprobar dos exámenes del Instituto Cervantes: DELE A2 (español) y CCSE (cultura y Constitución).'],
+docs:['Pasaporte y TIE','Certificado de nacimiento, legalizado y traducido','Certificados de antecedentes penales','Certificados del DELE A2 y del CCSE'],
+where:['Solicitud por internet en el Ministerio de Justicia','Tras la concesión: jura y después el DNI en la Policía Nacional con cita'],
+tips:['Mantén la residencia sin interrupciones: una interrupción puede reiniciar los años','Empieza pronto a preparar el DELE A2 y el CCSE'],ln:'Ministerio de Justicia'},
+{t:'Pasaporte',s:'Renovar tu pasaporte en España',
+what:['Los extranjeros renuevan el pasaporte en el consulado o la embajada de su país, no en oficinas españolas.','Los ciudadanos españoles sacan el pasaporte en la Policía Nacional con su DNI.'],
+docs:['Pasaporte antiguo','Fotos en el formato de tu país','Tu NIE/TIE y padrón, si el consulado lo pide','El formulario y la tasa del consulado'],
+where:['El consulado de tu país en Barcelona, o la embajada en Madrid','Mira su web para pedir cita'],
+tips:['Empieza pronto: algunos consulados tardan semanas o meses','Guarda el pasaporte antiguo. Algunos trámites lo piden'],ln:'Cita para pasaporte y DNI español'}];
+const D={'Independent guide · not an official government website':'Guía independiente · no es una web oficial del gobierno','Emergencies: 112':'Emergencias: 112','Your paperwork in Barcelona, made simple':'Tus trámites en Barcelona, fáciles','Where to start':'Por dónde empezar','Guides':'Guías','Phones':'Teléfonos','Tips':'Consejos','Your papers in Barcelona, step by step':'Tus papeles en Barcelona, paso a paso','Padrón, NIE, TIE, Seguridad Social, health card, help and nationality explained in plain words, with what to bring and where to go.':'Padrón, NIE, TIE, Seguridad Social, tarjeta sanitaria, ayudas y nacionalidad explicados con palabras sencillas: qué llevar y adónde ir.','Search':'Buscar','Nationality & DNI':'Nacionalidad y DNI','Please note:':'Importante:','this is a free, independent guide, not an official website. Rules, forms and fees change. Always check the official link on each card before you go, and book appointments only on official websites, where they are free.':'esta es una guía gratuita e independiente, no una web oficial. Las normas, los formularios y las tasas cambian. Consulta siempre el enlace oficial de cada tarjeta antes de ir y pide cita solo en las webs oficiales, donde es gratis.','Where to start when you arrive':'Por dónde empezar al llegar','Register your address with the city':'Registra tu domicilio en el Ayuntamiento','Your foreigner number and card':'Tu número y tarjeta de extranjero','Number to work legally':'Número para trabajar legalmente','Health card':'Tarjeta sanitaria','Your doctor at the local CAP':'Tu médico en el CAP de tu barrio','Social services and support':'Servicios sociales y apoyo','The usual order for most people. Your own case can be different.':'El orden habitual para la mayoría. Tu caso puede ser distinto.','No guide matches that search. Try “padrón”, “NIE” or “ayuda”.':'Ninguna guía coincide. Prueba con “padrón”, “NIE” o “ayuda”.','Useful phone numbers':'Teléfonos útiles','Barcelona city information and padrón appointments':'Información de Barcelona y citas para el padrón','Catalan government information line':'Información de la Generalitat de Catalunya','Spanish central government information':'Información de la Administración General del Estado','Emergencies: police, ambulance, fire':'Emergencias: policía, ambulancia, bomberos','Tips that save time':'Consejos para ahorrar tiempo','Keep copies':'Guarda copias','Bring the original and a photocopy of every document. Keep photos of them on your phone too.':'Lleva el original y una fotocopia de cada documento. Guarda también fotos en el móvil.','Appointments are free':'La cita es gratis','Never pay anyone for a “cita previa”. Book only on the official websites or phone lines.':'Nunca pagues a nadie por una cita previa. Pídela solo en las webs o teléfonos oficiales.','Padrón history matters':'El historial del padrón cuenta',"Many procedures, like arraigo, ask how long you have been registered. Register early and don't let it expire.":'Muchos trámites, como el arraigo, piden cuánto tiempo llevas empadronado. Empadrónate pronto y no dejes que caduque.','Translate and legalise':'Traduce y legaliza','Papers from your country usually need an apostille or legalisation and a sworn translation into Spanish.':'Los documentos de tu país suelen necesitar apostilla o legalización y traducción jurada al español.','A free, independent guide for newcomers in Barcelona. Not linked to any government office. Information is general and may change.':'Guía gratuita e independiente para recién llegados a Barcelona. No está vinculada a ninguna administración. La información es general y puede cambiar.','NIE and TIE':'NIE y TIE','Nationality and DNI':'Nacionalidad y DNI','Official websites':'Webs oficiales','Barcelona City Council':'Ayuntamiento de Barcelona','PASSPORT':'PASAPORTE'};
+const LB={en:['What is it','What to bring','Where to go','Tips','Official site'],es:['Qué es','Qué llevar','Adónde ir','Consejos','Web oficial']};
+let lang='en',G=GEN;
+const ul=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const render=()=>{$('list').innerHTML=G.map(g=>{const L=LB[lang];return `<details class="g" id="${g.id}"><summary><span class="ico" style="background:${g.c}"><svg viewBox="0 0 24 24">${I[g.ic]}</svg></span><span><h3>${g.t}</h3><p>${g.s}</p></span></summary><div class="body"><h4>${L[0]}</h4>${ul(g.what)}<h4>${L[1]}</h4>${ul(g.docs)}<h4>${L[2]}</h4>${ul(g.where)}<h4>${L[3]}</h4>${ul(g.tips)}<a class="off" href="${g.link[1]}">${L[4]}: ${g.link[0]} ↗</a></div></details>`}).join('')};
+render();
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let txt=G.map(g=>norm(JSON.stringify(g)));
+const run=q=>{q=norm(q.trim());let n=0;G.forEach((g,i)=>{const ok=!q||txt[i].includes(q);const el=$(g.id);el.style.display=ok?'':'none';if(ok)n++;el.open=!!q&&ok});$('none').style.display=n?'none':'block'};
+$('sform').addEventListener('submit',e=>{e.preventDefault();run($('q').value);$('guides').scrollIntoView()});
+$('q').addEventListener('input',e=>run(e.target.value));
+document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{$('q').value=b.dataset.q;run(b.dataset.q);$('guides').scrollIntoView()}));
+document.querySelectorAll('a[href^="#g-"]').forEach(a=>a.addEventListener('click',()=>{const d=$(a.getAttribute('href').slice(1));if(d){$('q').value='';run('');d.open=true}}));
+const nodes=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('#list,script,style')?2:(D[n.nodeValue.trim()]?1:2)});let n;while(n=w.nextNode())nodes.push([n,n.nodeValue]);}
+const setLang=l=>{lang=l;G=l==='es'?GEN.map((g,i)=>({...g,...GES[i],link:[GES[i].ln,g.link[1]]})):GEN;txt=G.map(g=>norm(JSON.stringify(g)));
+nodes.forEach(([n,o])=>{const k=o.trim();n.nodeValue=l==='es'?o.replace(k,D[k]):o});
+document.documentElement.lang=l;$('q').placeholder=l==='es'?'¿Qué papel necesitas?':'What paper do you need?';
+$('lang').textContent=l==='es'?'EN':'ES';$('lang').setAttribute('aria-label',l==='es'?'Switch to English':'Cambiar a español');
+render();run($('q').value);try{localStorage.setItem('pbcn-lang',l)}catch(e){}};
+$('lang').addEventListener('click',()=>setLang(lang==='es'?'en':'es'));
+try{if(localStorage.getItem('pbcn-lang')==='es')setLang('es')}catch(e){}
+$('menu').addEventListener('click',()=>$('nav').classList.toggle('open'));
+$('nav').addEventListener('click',()=>$('nav').classList.remove('open'));
+addEventListener('claude:export',e=>e.detail.setRows('#list',G.map(g=>({Topic:g.t,'What is it':g.what.join(' '),'What to bring':g.docs.join('; '),'Where to go':g.where.join('; '),Tips:g.tips.join(' '),'Official site':g.link[1]}))));
+}
+</script>
+</body>
+</html>
